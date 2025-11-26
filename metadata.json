@@ -1,0 +1,5 @@
+{
+  "name": "AI Smart Slicer",
+  "description": "An intelligent image slicing application that uses AI to suggest the best grid layouts and generates high-quality image slices for social media.",
+  "requestFramePermissions": []
+}
